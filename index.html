@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dikshit Khater — Open-Source SQLite Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Dikshit Khater (S232), Computer Science student at SVYASA Yoga University, Bengaluru. Showcasing 5 open-source contributions (F1-0098 to F5-0098) to nst-org/exercism-sqlite."
+    />
+    <meta property="og:title" content="Dikshit Khater — Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Interactive 3D portfolio showcasing 5 structured pull requests (F1-0098 to F5-0098) on nst-org/exercism-sqlite, core technical skills, and printable resume."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://dikshitkhater.github.io" />
+    <meta name="theme-color" content="#05070d" />
+    <link rel="canonical" href="https://dikshitkhater.github.io" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Navigation Bar -->
+    <header class="site-header" id="site-header">
+      <div class="nav-inner">
+        <a class="brand" href="#top" aria-label="Dikshit Khater Home">
+          <span class="brand-mark" aria-hidden="true">DK</span>
+          <span>Dikshit Khater</span>
+          <span class="brand-tag">S232</span>
+        </a>
+
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="#work" data-nav="work">Contributions</a></li>
+            <li><a href="#about" data-nav="about">About</a></li>
+            <li><a href="#skills" data-nav="skills">Skills</a></li>
+            <li><a href="#resume-section" data-nav="resume-section">Resume</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            class="nav-icon-btn"
+            href="https://github.com/dikshitkhater"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub profile (opens in new tab)"
+            title="GitHub: @dikshitkhater"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 0 0-1.34-1.76c-1.1-.75.08-.73.08-.73a2.52 2.52 0 0 1 1.84 1.24 2.56 2.56 0 0 0 3.5 1 2.55 2.55 0 0 1 .76-1.6c-2.66-.3-5.46-1.33-5.46-5.93a4.64 4.64 0 0 1 1.23-3.22 4.3 4.3 0 0 1 .12-3.18s1.01-.32 3.3 1.23a11.38 11.38 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23a4.3 4.3 0 0 1 .12 3.18 4.64 4.64 0 0 1 1.23 3.22c0 4.61-2.8 5.62-5.47 5.92a2.86 2.86 0 0 1 .81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"
+              />
+            </svg>
+          </a>
+          <a class="nav-resume-btn" href="resume.html" aria-label="Open printable resume">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+            </svg>
+            <span>Resume<span class="long-label"> / PDF</span></span>
+          </a>
+          <button
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <a href="#work">Contributions (F1–F5)</a>
+      <a href="#about">About &amp; Affiliation</a>
+      <a href="#skills">Core Skills</a>
+      <a href="https://github.com/dikshitkhater" target="_blank" rel="noopener noreferrer">GitHub (@dikshitkhater) ↗</a>
+      <a class="drawer-resume" href="resume.html">Open Printable Resume / PDF</a>
+    </div>
+
+    <main id="main">
+      <!-- Hero Section with Interactive 3D Architecture -->
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>SVYASA Bengaluru &middot; Open-Source Contributor &middot; S232</span>
+            </div>
+
+            <h1 class="hero-title">
+              Building verified <span class="gradient-text">SQLite &amp; open-source</span> engineering.
+            </h1>
+
+            <p class="hero-subtitle">
+              Dikshit Khater — 5-round contributor to <code>nst-org/exercism-sqlite</code>
+            </p>
+
+            <p class="hero-description">
+              Computer Science student at SVYASA Yoga University, Bengaluru, and Internshala Student Partner.
+              I focus on evidence-backed SQLite analysis, schema constraint hardening, specification audits,
+              and beginner-friendly technical documentation delivered through disciplined Git &amp; GitHub pull request workflows.
+            </p>
+
+            <div class="hero-cta-group">
+              <a class="btn btn-primary" href="resume.html">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="12" y1="18" x2="12" y2="12" />
+                  <polyline points="9 15 12 18 15 15" />
+                </svg>
+                View Resume / PDF
+              </a>
+              <a class="btn btn-secondary" href="#work">
+                Explore 5 Pull Requests
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+              <a
+                class="btn btn-ghost"
+                href="https://github.com/dikshitkhater"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub ↗
+              </a>
+            </div>
+
+            <div class="hero-meta-strip" aria-label="Portfolio highlights">
+              <div class="meta-item">
+                <span class="meta-label">Workflow Rounds</span>
+                <span class="meta-value">5 / 5 Complete</span>
+              </div>
+              <div class="meta-divider" aria-hidden="true"></div>
+              <div class="meta-item">
+                <span class="meta-label">PR Series</span>
+                <span class="meta-value">F1-0098 – F5-0098</span>
+              </div>
+              <div class="meta-divider" aria-hidden="true"></div>
+              <div class="meta-item">
+                <span class="meta-label">Code + Docs</span>
+                <span class="meta-value">SQLite Verified</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive 3D Canvas Stage -->
+          <div class="hero-stage" aria-label="Interactive 3D SQLite architecture and pull request constellation">
+            <div class="canvas-frame" id="canvas-frame">
+              <div class="stage-hud-top">
+                <div class="hud-badge">
+                  <span class="dot-cyan" aria-hidden="true"></span>
+                  <span>3D SQLite Core &middot; 5 PR Nodes</span>
+                </div>
+                <div class="hud-controls">
+                  <button
+                    type="button"
+                    class="hud-btn"
+                    id="toggle-spin"
+                    aria-pressed="true"
+                    title="Pause or resume 3D rotation"
+                  >
+                    Pause
+                  </button>
+                  <button
+                    type="button"
+                    class="hud-btn"
+                    id="reset-camera"
+                    title="Reset 3D camera angle"
+                  >
+                    Reset
+                  </button>
+                </div>
+              </div>
+
+              <canvas
+                id="scene-canvas"
+                role="img"
+                aria-label="Interactive 3D model of a layered SQLite database core orbited by five pull request nodes labeled F1-0098 through F5-0098. Drag to orbit and click nodes to inspect."
+              ></canvas>
+
+              <div class="stage-hud-bottom">
+                <span class="hud-hint">Drag to orbit &middot; Click any node</span>
+                <button type="button" class="hud-readout" id="active-node-btn" title="Inspect active pull request">
+                  Inspect F4-0098 &rarr;
+                </button>
+              </div>
+            </div>
+
+            <div class="node-quick-bar" role="group" aria-label="Focus pull request node in 3D view">
+              <button type="button" class="node-pill" data-focus="F1-0098" style="--pill-color: #818cf8">
+                <strong>F1</strong><span>Orient</span>
+              </button>
+              <button type="button" class="node-pill" data-focus="F2-0098" style="--pill-color: #38bdf8">
+                <strong>F2</strong><span>Verify</span>
+              </button>
+              <button type="button" class="node-pill" data-focus="F3-0098" style="--pill-color: #fbbf24">
+                <strong>F3</strong><span>Limits</span>
+              </button>
+              <button type="button" class="node-pill active" data-focus="F4-0098" style="--pill-color: #34d399">
+                <strong>F4</strong><span>Fix</span>
+              </button>
+              <button type="button" class="node-pill" data-focus="F5-0098" style="--pill-color: #a78bfa">
+                <strong>F5</strong><span>Improve</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5-Round Open-Source Contributions Section -->
+      <section class="section" id="work">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-kicker">Open-Source Portfolio &middot; nst-org/exercism-sqlite</span>
+            <h2 class="section-title">5-Round Engineering Workflow</h2>
+            <p class="section-desc">
+              A complete progression from codebase orientation and SQLite runtime verification to specification auditing,
+              constraint defect remediation, and beginner-focused schema documentation. Select any round to inspect full
+              branches, deliverables, and verification evidence.
+            </p>
+          </div>
+
+          <!-- 5-Step Pipeline Bar -->
+          <div class="pipeline-strip reveal" id="pipeline-strip" role="list" aria-label="Five open-source contribution rounds">
+            <button type="button" class="pipeline-step" data-open-pr="F1-0098" style="--step-color: #818cf8">
+              <span class="pipeline-num">Round 01</span>
+              <span class="pipeline-label">Orient</span>
+              <span class="pipeline-id">F1-0098</span>
+            </button>
+            <button type="button" class="pipeline-step" data-open-pr="F2-0098" style="--step-color: #38bdf8">
+              <span class="pipeline-num">Round 02</span>
+              <span class="pipeline-label">Verify</span>
+              <span class="pipeline-id">F2-0098</span>
+            </button>
+            <button type="button" class="pipeline-step" data-open-pr="F3-0098" style="--step-color: #fbbf24">
+              <span class="pipeline-num">Round 03</span>
+              <span class="pipeline-label">Limits</span>
+              <span class="pipeline-id">F3-0098</span>
+            </button>
+            <button type="button" class="pipeline-step" data-open-pr="F4-0098" style="--step-color: #34d399">
+              <span class="pipeline-num">Round 04</span>
+              <span class="pipeline-label">Fix</span>
+              <span class="pipeline-id">F4-0098</span>
+            </button>
+            <button type="button" class="pipeline-step" data-open-pr="F5-0098" style="--step-color: #a78bfa">
+              <span class="pipeline-num">Round 05</span>
+              <span class="pipeline-label">Improve</span>
+              <span class="pipeline-id">F5-0098</span>
+            </button>
+          </div>
+
+          <!-- Filter Toolbar -->
+          <div class="filter-bar reveal">
+            <div class="filter-tabs" role="group" aria-label="Filter pull requests by round type">
+              <button type="button" class="filter-tab" data-filter="all" aria-pressed="true">All (5)</button>
+              <button type="button" class="filter-tab" data-filter="Orient" aria-pressed="false">Orient</button>
+              <button type="button" class="filter-tab" data-filter="Verify" aria-pressed="false">Verify</button>
+              <button type="button" class="filter-tab" data-filter="Limits" aria-pressed="false">Limits</button>
+              <button type="button" class="filter-tab" data-filter="Fix" aria-pressed="false">Fix</button>
+              <button type="button" class="filter-tab" data-filter="Improve" aria-pressed="false">Improve</button>
+            </div>
+
+            <a
+              class="repo-pill-link"
+              href="https://github.com/nst-org/exercism-sqlite"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 0 0-1.34-1.76c-1.1-.75.08-.73.08-.73a2.52 2.52 0 0 1 1.84 1.24 2.56 2.56 0 0 0 3.5 1 2.55 2.55 0 0 1 .76-1.6c-2.66-.3-5.46-1.33-5.46-5.93a4.64 4.64 0 0 1 1.23-3.22 4.3 4.3 0 0 1 .12-3.18s1.01-.32 3.3 1.23a11.38 11.38 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23a4.3 4.3 0 0 1 .12 3.18 4.64 4.64 0 0 1 1.23 3.22c0 4.61-2.8 5.62-5.47 5.92a2.86 2.86 0 0 1 .81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"
+                />
+              </svg>
+              nst-org/exercism-sqlite ↗
+            </a>
+          </div>
+
+          <!-- Dynamic PR Cards Grid (rendered by app.js) -->
+          <div class="pr-grid" id="pr-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- About & Engineering Approach -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-kicker">Profile &amp; Context</span>
+            <h2 class="section-title">Grounded in verification, clarity, and discipline.</h2>
+            <p class="section-desc">
+              Every contribution under student label <code>S232</code> follows reproducible verification — quoting exact
+              source lines, running isolated SQLite tests, and separating observed behavior from assumptions.
+            </p>
+          </div>
+
+          <div class="bento-grid">
+            <article class="bento-card col-7 reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+              </div>
+              <h3>Dikshit Khater — Background &amp; Role</h3>
+              <p>
+                I am a Computer Science student at <strong>SVYASA Yoga University, Bengaluru</strong>, and an
+                <strong>Internshala Student Partner</strong>. I enjoy working close to the database layer, turning
+                ambiguous SQL edge cases and starter files into clear, testable documentation and minimal, high-confidence fixes.
+              </p>
+              <div class="profile-facts">
+                <div class="fact-box">
+                  <span>University</span>
+                  <strong>SVYASA Yoga University, Bengaluru</strong>
+                </div>
+                <div class="fact-box">
+                  <span>Leadership</span>
+                  <strong>Internshala Student Partner</strong>
+                </div>
+                <div class="fact-box">
+                  <span>Repository</span>
+                  <strong>nst-org/exercism-sqlite</strong>
+                </div>
+                <div class="fact-box">
+                  <span>Contributor Label</span>
+                  <strong>S232 (github.com/dikshitkhater)</strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="bento-card col-5 reveal">
+              <div class="card-icon emerald" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <h3>How I Ship Pull Requests</h3>
+              <ul class="workflow-list">
+                <li>
+                  <span class="wf-badge" style="--badge-c: #818cf8">Branch</span>
+                  <span>Dedicated branch per round (<code>student/S232/F1-0098</code> to <code>F5-0098</code>).</span>
+                </li>
+                <li>
+                  <span class="wf-badge" style="--badge-c: #38bdf8">Prove</span>
+                  <span>Run isolated in-memory SQLite checks with explicit before/after terminal evidence.</span>
+                </li>
+                <li>
+                  <span class="wf-badge" style="--badge-c: #fbbf24">Scope</span>
+                  <span>Flag spec ambiguities without silently altering unrelated behavior.</span>
+                </li>
+                <li>
+                  <span class="wf-badge" style="--badge-c: #34d399">Keep Minimal</span>
+                  <span>Ship surgical 1-line SQL fixes &amp; focused comment improvements with paired reports.</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-kicker">Core Toolkit</span>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-desc">
+              Practical tooling used across coursework, local macOS/Linux command-line debugging, and open-source pull requests.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-group reveal">
+              <div class="skill-group-head">
+                <h3>Databases &amp; Data</h3>
+                <span class="skill-count">02 core</span>
+              </div>
+              <div class="skill-chips">
+                <span class="skill-chip" style="--chip-c: #38bdf8">SQLite</span>
+                <span class="skill-chip" style="--chip-c: #34d399">SQL</span>
+                <span class="skill-chip" style="--chip-c: #818cf8">CHECK Constraints</span>
+                <span class="skill-chip" style="--chip-c: #fbbf24">UPDATE ... FROM</span>
+                <span class="skill-chip" style="--chip-c: #38bdf8">COALESCE Logic</span>
+                <span class="skill-chip" style="--chip-c: #a78bfa">Schema Audits</span>
+              </div>
+            </div>
+
+            <div class="skill-group reveal">
+              <div class="skill-group-head">
+                <h3>Languages &amp; Web</h3>
+                <span class="skill-count">03 core</span>
+              </div>
+              <div class="skill-chips">
+                <span class="skill-chip" style="--chip-c: #34d399">Python</span>
+                <span class="skill-chip" style="--chip-c: #fbbf24">Java</span>
+                <span class="skill-chip" style="--chip-c: #38bdf8">HTML</span>
+                <span class="skill-chip" style="--chip-c: #818cf8">CSS &amp; JS</span>
+                <span class="skill-chip" style="--chip-c: #a78bfa">Markdown Docs</span>
+              </div>
+            </div>
+
+            <div class="skill-group reveal">
+              <div class="skill-group-head">
+                <h3>Workflow &amp; Systems</h3>
+                <span class="skill-count">03 core</span>
+              </div>
+              <div class="skill-chips">
+                <span class="skill-chip" style="--chip-c: #38bdf8">Git</span>
+                <span class="skill-chip" style="--chip-c: #a78bfa">GitHub PRs</span>
+                <span class="skill-chip" style="--chip-c: #818cf8">Branching Strategy</span>
+                <span class="skill-chip" style="--chip-c: #34d399">Linux CLI</span>
+                <span class="skill-chip" style="--chip-c: #fbbf24">Spec Auditing</span>
+                <span class="skill-chip" style="--chip-c: #38bdf8">Evidence Testing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dedicated Resume CTA Section -->
+      <section class="section" id="resume-section">
+        <div class="container">
+          <div class="resume-cta-card reveal">
+            <div>
+              <span class="section-kicker" style="margin-bottom: 14px">Print-Ready &amp; ATS-Friendly</span>
+              <h2>Need a PDF resume?</h2>
+              <p>
+                Open the dedicated single-page resume summarizing all five <code>nst-org/exercism-sqlite</code> pull
+                requests (<code>F1-0098</code> through <code>F5-0098</code>), core technical skills, SVYASA Yoga University
+                background, and Internshala Student Partner leadership — styled for clean A4/Letter PDF export.
+              </p>
+            </div>
+            <div class="resume-cta-actions">
+              <a class="btn btn-primary" href="resume.html">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
+                  <polyline points="14 2 14 8 20 8" />
+                </svg>
+                Open Printable Resume
+              </a>
+              <a class="btn btn-secondary" href="resume.html?print=1">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 6 2 18 2 18 9" />
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                  <rect x="6" y="14" width="12" height="8" />
+                </svg>
+                Print / Save PDF
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <strong>Dikshit Khater</strong>
+          <span>dikshitkhater.github.io &middot; Student Label S232 &middot; Bengaluru, India</span>
+        </div>
+        <div class="footer-links">
+          <a href="#work">Contributions</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="resume.html">Resume / PDF</a>
+          <a href="https://github.com/dikshitkhater" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://github.com/nst-org/exercism-sqlite" target="_blank" rel="noopener noreferrer">exercism-sqlite ↗</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Native Accessible Pull Request Inspector Dialog -->
+    <dialog class="pr-dialog" id="pr-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-shell" id="dialog-shell">
+        <div class="dialog-head">
+          <div>
+            <div class="pr-badges" id="dialog-badges"></div>
+            <h2 class="dialog-title" id="dialog-title">Pull Request Details</h2>
+          </div>
+          <button type="button" class="dialog-close" id="dialog-close" aria-label="Close details dialog">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="dialog-body">
+          <div>
+            <p class="dialog-section-label">Summary</p>
+            <p class="pr-summary" id="dialog-summary"></p>
+          </div>
+
+          <div>
+            <p class="dialog-section-label">Repository Metadata (Copyable)</p>
+            <div class="dialog-facts" id="dialog-facts"></div>
+          </div>
+
+          <div>
+            <p class="dialog-section-label">Key Findings &amp; Verification Evidence</p>
+            <ul class="dialog-highlights" id="dialog-highlights"></ul>
+          </div>
+
+          <div>
+            <p class="dialog-section-label" id="dialog-snippet-label">Code / Evidence Snippet</p>
+            <pre class="pr-snippet" id="dialog-snippet"></pre>
+          </div>
+        </div>
+
+        <div class="dialog-foot">
+          <div class="dialog-nav">
+            <button type="button" class="btn btn-ghost btn-sm" id="dialog-prev">&larr; Prev PR</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="dialog-next">Next PR &rarr;</button>
+          </div>
+          <a
+            class="btn btn-secondary btn-sm"
+            id="dialog-repo-link"
+            href="https://github.com/nst-org/exercism-sqlite"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View on GitHub ↗
+          </a>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dikshit Khater — Resume (PDF-Ready)</title>
+    <meta
+      name="description"
+      content="Print-ready and PDF-exportable resume of Dikshit Khater (S232), Computer Science student at SVYASA Yoga University, Bengaluru, documenting 5 open-source PRs on nst-org/exercism-sqlite."
+    />
+    <meta name="theme-color" content="#070b14" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="resume.css" />
+  </head>
+  <body>
+    <!-- Non-print toolbar -->
+    <div class="toolbar" role="region" aria-label="Resume actions">
+      <div class="toolbar-left">
+        <a class="tb-btn" href="index.html">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12" />
+            <polyline points="12 19 5 12 12 5" />
+          </svg>
+          Back to Portfolio
+        </a>
+        <span class="toolbar-note">Tip: In print dialog, choose “Save as PDF” (A4, Portrait).</span>
+      </div>
+      <div class="toolbar-right">
+        <button type="button" class="tb-btn" id="theme-toggle" aria-pressed="false">
+          Dark Preview
+        </button>
+        <button type="button" class="tb-btn tb-btn-primary" id="print-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="8" />
+          </svg>
+          Print / Save as PDF
+        </button>
+      </div>
+    </div>
+
+    <!-- Single-Page Printable Resume Sheet -->
+    <main class="sheet-stage">
+      <article class="resume-sheet" aria-label="Resume of Dikshit Khater">
+        <!-- Header -->
+        <header class="r-header">
+          <div>
+            <h1 class="r-name">Dikshit Khater</h1>
+            <p class="r-headline">Computer Science Student &amp; Open-Source Contributor (SQLite / SQL)</p>
+            <p class="r-affiliation">SVYASA Yoga University, Bengaluru &middot; Internshala Student Partner</p>
+          </div>
+          <div class="r-contact">
+            <span>Bengaluru, India</span>
+            <a href="https://dikshitkhater.github.io">dikshitkhater.github.io</a>
+            <a href="https://github.com/dikshitkhater" target="_blank" rel="noopener noreferrer">github.com/dikshitkhater</a>
+            <span class="r-label-pill">STUDENT LABEL: S232</span>
+          </div>
+        </header>
+
+        <!-- Summary -->
+        <section class="r-section">
+          <h2 class="r-section-title">Profile Summary</h2>
+          <p class="r-summary">
+            Computer Science undergraduate at SVYASA Yoga University, Bengaluru, and Internshala Student Partner with
+            hands-on open-source experience in SQLite, SQL schema correctness, isolated CLI verification, and structured
+            Git/GitHub pull request workflows. Completed a 5-round engineering workflow (<code>F1-0098</code> to
+            <code>F5-0098</code>) on <strong>nst-org/exercism-sqlite</strong>, shipping evidence-backed documentation,
+            specification audits, and verified SQL improvements.
+          </p>
+        </section>
+
+        <!-- Core Skills -->
+        <section class="r-section">
+          <h2 class="r-section-title">Core Technical Skills</h2>
+          <div class="r-skills">
+            <div class="r-skill-col">
+              <h3>Databases &amp; Querying</h3>
+              <p>SQLite, SQL, <code>CHECK</code> constraints, <code>UPDATE ... FROM</code>, <code>COALESCE</code>, in-memory verification</p>
+            </div>
+            <div class="r-skill-col">
+              <h3>Languages &amp; Web</h3>
+              <p>Python, Java, HTML, Markdown documentation</p>
+            </div>
+            <div class="r-skill-col">
+              <h3>Tools &amp; Workflow</h3>
+              <p>Git &amp; GitHub (branching, pull requests, Markdown docs), Linux CLI, macOS SQLite CLI</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Open-Source Experience -->
+        <section class="r-section">
+          <h2 class="r-section-title">Open-Source Contributions — 5-Round Workflow</h2>
+          <div class="r-role-head">
+            <h3>Contributor (Label: S232) &mdash; Exercism SQLite Track</h3>
+            <code>nst-org/exercism-sqlite</code>
+          </div>
+          <p class="r-role-meta">
+            Repository: <a href="https://github.com/nst-org/exercism-sqlite" target="_blank" rel="noopener noreferrer">github.com/nst-org/exercism-sqlite</a>
+            &middot; Delivered 5 dedicated branches, Markdown evidence reports, verified SQL fixes, and schema comment updates.
+          </p>
+
+          <div class="r-pr-list">
+            <div class="r-pr-item">
+              <div class="r-pr-item-top">
+                <span class="r-pr-item-title">
+                  <span class="r-pr-item-id">R1 &middot; F1-0098</span>Orient — Protein Translation Starter Analysis
+                </span>
+                <span class="r-pr-branch">student/S232/F1-0098</span>
+              </div>
+              <p class="r-pr-desc">
+                Analyzed the 8-line SQL starter file and documented its purpose, users, table schema
+                (<code>strand</code>, <code>result</code>, and <code>error</code> columns), and execution workflow with direct quoted evidence.
+              </p>
+              <p class="r-pr-meta">
+                Target: exercises/practice/protein-translation/protein-translation.sql &nbsp;|&nbsp; Deliverable: work/S232/F1-0098.md
+              </p>
+            </div>
+
+            <div class="r-pr-item">
+              <div class="r-pr-item-top">
+                <span class="r-pr-item-title">
+                  <span class="r-pr-item-id">R2 &middot; F2-0098</span>Verify — Collatz Conjecture Reporter Logic
+                </span>
+                <span class="r-pr-branch">student/S232/F2-0098</span>
+              </div>
+              <p class="r-pr-desc">
+                Independently tested the <code>UPDATE ... FROM</code> query's <code>COALESCE(actual.steps, 'NULL')</code>
+                logic in an in-memory SQLite database on macOS with mock <code>tests</code> and <code>collatz</code> tables,
+                confirming it prints <code>'NULL'</code> in failure messages instead of nullifying the whole string.
+              </p>
+              <p class="r-pr-meta">
+                Target: exercises/practice/collatz-conjecture/test_reporter.sql &nbsp;|&nbsp; Deliverable: work/S232/F2-0098.md
+              </p>
+            </div>
+
+            <div class="r-pr-item">
+              <div class="r-pr-item-top">
+                <span class="r-pr-item-title">
+                  <span class="r-pr-item-id">R3 &middot; F3-0098</span>Limits — Resistor Color Duo Specification Audit
+                </span>
+                <span class="r-pr-branch">student/S232/F3-0098</span>
+              </div>
+              <p class="r-pr-desc">
+                Audited the exercise specification and documented undocumented edge cases &mdash; inputs with fewer than
+                two colors, invalid/unknown color names, and case sensitivity &mdash; noting the spec only defines behavior for more than two colors.
+              </p>
+              <p class="r-pr-meta">
+                Target: exercises/practice/resistor-color-duo/.docs/instructions.md &nbsp;|&nbsp; Deliverable: work/S232/F3-0098.md
+              </p>
+            </div>
+
+            <div class="r-pr-item">
+              <div class="r-pr-item-top">
+                <span class="r-pr-item-title">
+                  <span class="r-pr-item-id">R4 &middot; F4-0098</span>Fix — Pangram Strict Boolean Constraint
+                </span>
+                <span class="r-pr-branch">student/S232/F4-0098</span>
+              </div>
+              <p class="r-pr-desc">
+                Identified that <code>expected BOOLEAN NOT NULL</code> (line 15) did not prevent non-boolean values in SQLite.
+                Added <code>CHECK (expected IN (0, 1))</code> and ran before/after SQLite commands proving invalid inserts are
+                rejected while all existing True/False test rows still load cleanly.
+              </p>
+              <p class="r-pr-meta">
+                Target: exercises/practice/pangram/create_test_table.sql &nbsp;|&nbsp; Deliverable: work/S232/F4-0098.md + 1-line SQL fix
+              </p>
+            </div>
+
+            <div class="r-pr-item">
+              <div class="r-pr-item-top">
+                <span class="r-pr-item-title">
+                  <span class="r-pr-item-id">R5 &middot; F5-0098</span>Improve — D&amp;D Character Schema Comment Clarity
+                </span>
+                <span class="r-pr-branch">student/S232/F5-0098</span>
+              </div>
+              <p class="r-pr-desc">
+                Expanded the line 13 schema comment to explain why <code>constitution</code> and <code>modifier</code> are
+                <code>NULL</code> while <code>expected</code> stores rule strings/JSON for <code>ability</code> and
+                <code>character</code> rows (vs. integers and <code>''</code> for <code>modifier</code> rows). Verified in SQLite
+                that all 19 rows (16 modifier, 1 ability, 2 character) load without errors.
+              </p>
+              <p class="r-pr-meta">
+                Target: exercises/practice/dnd-character/create_test_table.sql &nbsp;|&nbsp; Deliverable: work/S232/F5-0098.md + schema comment update
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Education & Leadership -->
+        <div class="r-two-col">
+          <section class="r-section" style="margin-bottom: 0">
+            <h2 class="r-section-title">Education &amp; Campus Leadership</h2>
+            <div class="r-edu-item">
+              <div class="r-edu-title">SVYASA Yoga University, Bengaluru</div>
+              <div class="r-edu-sub">Computer Science Undergraduate</div>
+            </div>
+            <div class="r-edu-item">
+              <div class="r-edu-title">Internshala Student Partner</div>
+              <div class="r-edu-sub">Student Ambassador &amp; Peer Outreach</div>
+              <ul class="r-bullets">
+                <li>Represent student opportunities and technical skill-building initiatives on campus.</li>
+                <li>Collaborate across student communities with clear communication and structured follow-through.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="r-section" style="margin-bottom: 0">
+            <h2 class="r-section-title">Engineering Highlights</h2>
+            <ul class="r-bullets">
+              <li><strong>Evidence-first analysis:</strong> Quotes exact source files and lines before proposing changes.</li>
+              <li><strong>Reproducible SQLite testing:</strong> Validates logic and constraints in isolated in-memory databases and CLI checks.</li>
+              <li><strong>Minimal, reviewable PRs:</strong> Keeps branch scope tight (1-line constraint fix, targeted schema documentation).</li>
+              <li><strong>Static web publishing:</strong> Built responsive portfolio &amp; PDF-ready resume hosted at <code>dikshitkhater.github.io</code>.</li>
+            </ul>
+          </section>
+        </div>
+
+        <footer class="r-footer">
+          <span>Dikshit Khater &middot; S232</span>
+          <span>Portfolio: https://dikshitkhater.github.io &middot; GitHub: github.com/dikshitkhater</span>
+        </footer>
+      </article>
+    </main>
+
+    <script>
+      (() => {
+        const printBtn = document.getElementById('print-btn');
+        const themeToggle = document.getElementById('theme-toggle');
+
+        printBtn?.addEventListener('click', () => window.print());
+
+        themeToggle?.addEventListener('click', () => {
+          const isDark = document.body.classList.toggle('dark-paper');
+          themeToggle.setAttribute('aria-pressed', String(isDark));
+          themeToggle.textContent = isDark ? 'Paper Preview' : 'Dark Preview';
+        });
+
+        // Support direct "Print / Save PDF" link from portfolio (resume.html?print=1)
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('print') === '1') {
+          window.addEventListener('load', () => {
+            setTimeout(() => window.print(), 350);
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
